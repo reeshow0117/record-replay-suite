@@ -1,0 +1,14 @@
+{
+  "name": "local-suites",
+  "owner": {
+    "name": "常瑞潇"
+  },
+  "plugins": [
+    {
+      "name": "record-replay-suite",
+      "source": "./plugins/record-replay-suite",
+      "description": "演示录制与技能沉淀套件。在 ugarchance/record-and-replay 开源录制引擎（浏览器 Playwright 事件流 + macOS/Windows/Linux 桌面事件流）之上补齐了三块真实缺口：录制内容脱敏审查（原引擎桌面模式零脱敏、trace 完全不脱敏）、录制资产库管理（体积/时长/敏感分级/安全清理）、单文件离线 HTML 故事板（截图 + 事件时间轴 + 选择器候选可视化）。四个能力串成闭环：录制 → 脱敏审查 → 故事板复核 → 生成可复用 skill → 资产归档。",
+      "version": "v1.0.0"
+    }
+  ]
+}
